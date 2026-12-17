@@ -1,2 +1,22 @@
-# My-Sign-Up-Page
-My Sign Up Page
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+</head>
+<body>
+    <h1>Create your Account</h1>
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+        <label>Email Address:</label><br>
+        <input type="email" placeholder="Enter your Email"><br><br>
+        <labe>Password:</labe><br>
+        <input type="password" placeholder="Enter your password"><br><br>
+        <label>Confirm Password:</label><<br>
+        <input type="password" placeholder="Confirm Passsword"><br><br>
+        <button type="submit">Sign Up</button>
+    </form>
+</body>
+</html>
